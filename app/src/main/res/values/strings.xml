@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">麦克风守卫</string>
+    <string name="app_title">MIC GUARD</string>
+    <string name="app_subtitle">独占麦克风 · 阻断后台偷听</string>
+
+    <string name="btn_hog">开始抢占</string>
+    <string name="btn_release">释放麦克风</string>
+    <string name="status_on">已抢占麦克风</string>
+    <string name="status_off">麦克风已释放</string>
+    <string name="hint_idle">按下按钮后本应用独占麦克风，其它应用采集到的将是静音</string>
+    <string name="hint_on_phone_allowed">运行中：电话可抢占麦克风，其它应用一律被阻断</string>
+    <string name="hint_on_phone_blocked">运行中：即使来电也不让出麦克风，通话将听不到声音</string>
+
+    <string name="option_phone">允许电话抢占</string>
+    <string name="option_phone_desc">关闭后通话对方也将听不到你的声音</string>
+
+    <string name="channel_name">麦克风守卫</string>
+    <string name="channel_desc">占麦克风期间常驻通知</string>
+    <string name="notif_title">正在独占麦克风</string>
+    <string name="notif_text">已阻断后台应用录音 · 电话：%1$s</string>
+    <string name="notif_phone_on">允许</string>
+    <string name="notif_phone_off">拒绝</string>
+    <string name="notif_paused">通话中，已让出麦克风</string>
+    <string name="notif_stop">释放</string>
+</resources>
