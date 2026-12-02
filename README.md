@@ -31,7 +31,7 @@ audioManager.isMicrophoneMute = true
 
 ## 安装
 
-下载 `dist/MicGuard-v1.1.apk` 安装。需 Android 8.0+（minSdk 26）。
+下载 [dist/MicGuard-v1.1.apk](dist/MicGuard-v1.1.apk) 安装。需 Android 8.0+（minSdk 26）。
 
 建议在系统设置里授予「后台运行 / 自启动」权限，否则部分 ROM 会杀进程。
 

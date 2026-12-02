@@ -26,7 +26,7 @@ import androidx.core.content.ContextCompat
 import kotlin.concurrent.thread
 
 /**
- * 通过硬件静音 + 音频焦点 + MODE_IN_COMMUNICATION + 常驻 AudioRecord 的组合，
+ * 通过音频焦点 + MODE_IN_COMMUNICATION + 常驻 AudioRecord 的组合，
  * 独占麦克风，让后台应用拿到静音数据。
  */
 class MicHogService : Service() {
@@ -150,7 +150,7 @@ class MicHogService : Service() {
     // ------------------------------------------------------------ 硬件静音
 
     private fun setMute(on: Boolean) {
-        muteApplied = true
+        muteApplied = on
         runCatching { audioManager.isMicrophoneMute = on }
     }
 
